@@ -1,0 +1,70 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aniban_HTMLFormTASK</title>
+</head>
+<body>
+
+    <marquee direction="right" behavior="alternate" bgcolor="#FFFFCC" scrollamount="5">
+        Limited-Time Offer! Order within 24 hours and receive a complimentary carrying case!
+    </marquee>
+
+    <h1>Chrono-Stabilizer 5000</h1>
+    <h2>Request More Info</h2>
+
+    <h3>Product Specifications</h3>
+    <dl>
+        <dt><strong>Model Name:</strong></dt>
+        <dd>Chrono-Stabilizer 5000</dd>
+
+        <dt><strong>Material:</strong></dt>
+        <dd>Aerospace-grade Titanium Alloy</dd>
+
+        <dt><strong>Warranty:</strong></dt>
+        <dd>3-Year Limited Warranty (Parts and Labor)</dd>
+
+        <dt><strong>Power Source:</strong></dt>
+        <dd>Bio-Kinetic Energy Cell</dd>
+    </dl>
+
+    <hr>
+
+    <h3>Customer Inquiry Form</h3>
+
+    <form action="submit_inquiry.php" method="post">
+        <!-- Full Name -->
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+
+        <!-- Email Address -->
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@email.com"><br><br>
+
+        <!-- Contact Method (Radio Buttons) -->
+        <label>Preferred Contact Method:</label><br>
+        <input type="radio" id="contact_email" name="contact_method" value="Email">
+        <label for="contact_email">Email</label><br>
+
+        <input type="radio" id="contact_phone" name="contact_method" value="Phone">
+        <label for="contact_phone">Phone</label><br><br>
+
+        <!-- Preferred Inquiry Time -->
+        <label for="inquiry_time">Preferred Inquiry Time:</label><br>
+        <input type="time" id="inquiry_time" name="inquiry_time"><br><br>
+
+        <!-- Specific Question -->
+        <label for="question">Specific Question:</label><br>
+        <textarea id="question" name="question" rows="5" placeholder="Type your question here..."></textarea><br><br>
+
+        <!-- Subscription Checkbox -->
+        <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+        <label for="subscribe">Subscribe to our weekly newsletter.</label><br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Send Inquiry">
+    </form>
+
+</body>
+</html>
